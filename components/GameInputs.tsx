@@ -86,8 +86,8 @@ export default function GameInputs({
 
       <div className="border-t border-gray-800" />
 
-      <SliderInput label="現在のポットサイズ" value={potSize} onChange={setPotSize} min={0} max={500} step={5} />
-      <SliderInput label="コールするベット額" value={betToCall} onChange={setBetToCall} min={0} max={500} step={5} />
+      <SliderInput label="ポットサイズ（相手のベット込み合計）" value={potSize} onChange={setPotSize} min={0} max={500} step={5} />
+      <SliderInput label="相手のベット額（自分がコールする額）" value={betToCall} onChange={setBetToCall} min={0} max={500} step={5} />
       <SliderInput label="自分のスタック" value={stackSize} onChange={setStackSize} min={1} max={500} step={5} />
 
       <div className="bg-gray-800/60 rounded-xl px-4 py-3 flex flex-wrap gap-4 text-xs">

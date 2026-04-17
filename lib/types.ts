@@ -11,6 +11,7 @@ export interface GameState {
   holeCards: Card[];
   communityCards: Card[];
   position: Position;
+  villainPosition: Position | null;
   potSize: number;
   betToCall: number;
   stackSize: number;
